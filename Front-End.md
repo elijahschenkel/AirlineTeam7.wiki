@@ -5,7 +5,7 @@
 * SASS
 * JS
 
-Inspiration for layout, background, nav lists, general flow of the website, etc from Dimension by [HTML5 UP] (https://html5up.net/dimension).
+Inspiration for layout, background, nav lists, general flow of the website, etc from Dimension by [HTML5 UP](https://html5up.net/dimension).
 
 All HTML, CSS, and JS code written by Kristine Holland. 
 
