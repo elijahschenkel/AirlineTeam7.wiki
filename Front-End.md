@@ -5,6 +5,7 @@ Tools Used:
 * CSS3
 * SASS (CSS extension)
 * JS
+* JQuery
 * Font-Awesome (icons, etc)
 * Brackets.io
 
